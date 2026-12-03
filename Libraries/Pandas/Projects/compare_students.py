@@ -292,6 +292,6 @@ def main():
     append_csv(out_path, meta, summary, sections)
     print(f"\nAppended to: {out_path}")
 
-
-if __name__ == "__main__":
-    main()
+while True:
+    if __name__ == "__main__":
+        main()
